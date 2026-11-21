@@ -241,3 +241,56 @@ document.addEventListener('DOMContentLoaded', () => {
     window.location.href = 'ar/index.html';
   }
 });
+// Ausbildung orientation site (ausbildung.europassacademy.com): top banner + menu link on every page.
+// Self-contained and wrapped in try/catch so it can never break the rest of the site.
+document.addEventListener('DOMContentLoaded', () => {
+  try {
+    const lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+    const TXT = {
+      fr: { lien: 'Ausbildung 2027', bandeau: "Ausbildung en Allemagne 2027 : les offres du jour et vos chances, gratuitement.", cta: 'Voir les offres', fermer: 'Fermer', chemin: '/' },
+      ar: { lien: 'التكوين في ألمانيا 2027', bandeau: 'التكوين المهني في ألمانيا 2027: عروض اليوم وحظوظك، مجاناً.', cta: 'شاهد العروض', fermer: 'إغلاق', chemin: '/ar/' },
+      en: { lien: 'Ausbildung 2027', bandeau: "Ausbildung in Germany 2027: today's openings and your chances, free.", cta: 'See openings', fermer: 'Close', chemin: '/' }
+    };
+    const t = TXT[lang] || TXT.en;
+    const url = 'https://ausbildung.europassacademy.com' + t.chemin + '?source=site-principal';
+    const header = document.getElementById('site-header');
+
+    // 1) Top banner (can be closed; stays hidden 7 days)
+    let ferme = 0;
+    try { ferme = +localStorage.getItem('ea_bandeau_ausbildung') || 0; } catch (e) { }
+    if (header && Date.now() - ferme > 7 * 864e5) {
+      const b = document.createElement('div');
+      b.id = 'bandeau-ausbildung';
+      b.setAttribute('role', 'region');
+      b.setAttribute('aria-label', t.lien);
+      b.style.cssText = 'background:#0B1A33;color:#fff;font-size:14px;line-height:1.4;padding:9px 44px 9px 16px;position:relative;text-align:center';
+      if (document.documentElement.dir === 'rtl') b.style.padding = '9px 16px 9px 44px';
+      const p = document.createElement('span'); p.textContent = t.bandeau + ' ';
+      const a = document.createElement('a');
+      a.href = url; a.textContent = t.cta + (document.documentElement.dir === 'rtl' ? ' ←' : ' →');
+      a.style.cssText = 'display:inline-block;margin:2px 6px;background:#CE0011;color:#fff;font-weight:700;padding:4px 12px;border-radius:999px;text-decoration:none;white-space:nowrap';
+      const x = document.createElement('button');
+      x.type = 'button'; x.textContent = '×'; x.setAttribute('aria-label', t.fermer);
+      x.style.cssText = 'position:absolute;top:50%;transform:translateY(-50%);' + (document.documentElement.dir === 'rtl' ? 'left' : 'right') + ':10px;background:none;border:0;color:#C9D3E6;font-size:22px;line-height:1;cursor:pointer;padding:4px 8px';
+      x.addEventListener('click', () => { b.remove(); try { localStorage.setItem('ea_bandeau_ausbildung', String(Date.now())); } catch (e) { } });
+      b.append(p, a, x);
+      header.parentNode.insertBefore(b, header);
+    }
+
+    // 2) Menu link (desktop menu and mobile drawer), right after "Home"
+    const lien = (classes) => {
+      const l = document.createElement('a');
+      l.href = url; l.className = classes; l.textContent = t.lien;
+      l.style.color = '#CE0011'; l.style.fontWeight = '700';
+      return l;
+    };
+    const nav = header && header.querySelector('nav');
+    if (nav && nav.firstElementChild) nav.firstElementChild.after(lien('nav-link text-sm'));
+    const tiroir = document.querySelector('#nav-drawer a.nav-link');
+    if (tiroir) {
+      const l = lien('py-3 border-b nav-link');
+      l.style.borderColor = 'var(--border-default)';
+      tiroir.after(l);
+    }
+  } catch (e) { /* never break the page */ }
+});
