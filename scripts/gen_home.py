@@ -100,6 +100,19 @@ L = {
 }
 ALT = {'en':'index.html','fr':'fr/index.html','ar':'ar/index.html'}
 
+def footer(code):
+    c=L[code]; e=html.escape; pre=c['pre']
+    return f'''<footer class="ep-foot"><div class="ep-wrap">
+ <div class="ep-foot-grid">
+  <div><a href="{c['home']}" class="ep-logo"><img src="{pre}assets/images/europass-academy-logo.png" alt="" width="46" height="46" style="height:46px;width:auto"><span translate="no">EuroPass <b>Academy</b></span></a><p>{e(c['foot_about'])}</p>
+   <div class="ep-soc"><a href="https://instagram.com/europass.maroc" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="{WA}" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div></div>
+  <div><h4>{e(c['foot_links'])}</h4><ul>{''.join(f'<li><a href="{h}">{e(t)}</a></li>' for h,t in c['nav'])}</ul></div>
+  <div><h4>{e(c['login'])}</h4><ul><li><a href="{PLATFORM}">online.europassacademy.com</a></li><li><a href="{pre}test-level.html">{e(c['start'])}</a></li><li><a href="{pre}privacy.html">Privacy</a></li><li><a href="{pre}terms.html">Terms</a></li></ul></div>
+  <div><h4>{e(c['foot_contact'])}</h4><ul><li><i class="fas fa-location-dot"></i> {e(c['addr'])}</li><li dir="ltr"><i class="fas fa-phone"></i> +212 664 463 723</li><li><i class="fas fa-envelope"></i> hello@europassacademy.com</li></ul></div>
+ </div>
+ <p style="margin-top:40px;font-size:13px;opacity:.6">© 2026 EuroPass Academy. {e(c['rights'])}.</p>
+</div></footer>'''
+
 def build(code):
     c=L[code]; e=html.escape; pre=c['pre']
     def alt(k):  # relative link to another language homepage
@@ -185,16 +198,7 @@ def build(code):
 <section class="ep-cta"><div class="ep-wrap"><h2>{e(c['cta_h'])}</h2><p>{e(c['cta_p'])}</p><div class="row"><a class="ep-btn ep-btn-o" href="{pre}test-level.html">{e(c['cta_b'])}</a><a class="ep-btn ep-btn-wh" href="{WA}"><i class="fab fa-whatsapp"></i> {e(c['cta2'])}</a></div></div></section>
 </main>
 
-<footer class="ep-foot"><div class="ep-wrap">
- <div class="ep-foot-grid">
-  <div><a href="{c['home']}" class="ep-logo"><img src="{pre}assets/images/europass-academy-logo.png" alt="" width="46" height="46" style="height:46px;width:auto"><span translate="no">EuroPass <b>Academy</b></span></a><p>{e(c['foot_about'])}</p>
-   <div class="ep-soc"><a href="https://instagram.com/europass.maroc" aria-label="Instagram"><i class="fab fa-instagram"></i></a><a href="{WA}" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div></div>
-  <div><h4>{e(c['foot_links'])}</h4><ul>{''.join(f'<li><a href="{h}">{e(t)}</a></li>' for h,t in c['nav'])}</ul></div>
-  <div><h4>{e(c['login'])}</h4><ul><li><a href="{PLATFORM}">online.europassacademy.com</a></li><li><a href="{pre}test-level.html">{e(c['start'])}</a></li><li><a href="{pre}privacy.html">Privacy</a></li><li><a href="{pre}terms.html">Terms</a></li></ul></div>
-  <div><h4>{e(c['foot_contact'])}</h4><ul><li><i class="fas fa-location-dot"></i> {e(c['addr'])}</li><li dir="ltr"><i class="fas fa-phone"></i> +212 664 463 723</li><li><i class="fas fa-envelope"></i> hello@europassacademy.com</li></ul></div>
- </div>
- <p style="margin-top:40px;font-size:13px;opacity:.6">© 2026 EuroPass Academy. {e(c['rights'])}.</p>
-</div></footer>
+{footer(code)}
 <a class="ep-fixed-wa" href="{WA}" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <script>
 (function(){{
