@@ -1,0 +1,42 @@
+/* EuroPass shared header — one component used on every page (EN / FR / AR). Scoped to .eph-*  */
+#site-header.eph{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94)!important;backdrop-filter:blur(12px);border-bottom:1px solid #E1E8F8!important;font-family:inherit;transition:box-shadow .2s}
+#site-header.eph.is-scrolled{box-shadow:0 6px 24px -14px rgba(2,31,106,.35)}
+.eph *{box-sizing:border-box}
+.eph a{text-decoration:none}
+.eph-wrap{max-width:1240px;margin:0 auto;padding:0 20px;height:72px;display:flex;align-items:center;gap:14px}
+.eph-logo{display:flex;align-items:center;flex-shrink:0}
+.eph-logo img{height:50px;width:auto;display:block}
+.eph-nav{display:none;align-items:center;gap:2px;margin-inline-start:12px;flex:1;min-width:0}
+.eph-nav>a,.eph-more>summary{font-size:15px;font-weight:500;color:#0B1B4B;padding:9px 12px;border-radius:10px;white-space:nowrap;cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px;transition:background .15s,color .15s}
+.eph-nav>a:hover,.eph-more>summary:hover,.eph-more[open]>summary{background:#F4F7FF;color:#1D419E}
+.eph-nav>a[aria-current=page]{color:#E40014;font-weight:700}
+.eph-more>summary::-webkit-details-marker{display:none}
+.eph-more>summary svg{width:14px;height:14px;transition:transform .2s}
+.eph-more[open]>summary svg{transform:rotate(180deg)}
+.eph-more{position:relative}
+.eph-panel{position:absolute;inset-inline-end:0;top:calc(100% + 10px);width:min(680px,92vw);background:#fff;border:1px solid #E1E8F8;border-radius:20px;box-shadow:0 24px 60px -20px rgba(2,31,106,.35);padding:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;z-index:70}
+.eph-nav .eph-more{margin-inline-start:0}
+.eph-grp h4{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#5B678C;margin:0 0 6px;padding:0 10px}
+.eph-grp a{display:block;padding:8px 10px;border-radius:10px;font-size:14.5px;color:#0B1B4B;font-weight:500}
+.eph-grp a:hover{background:#F4F7FF;color:#1D419E}
+.eph-grp a.hot{color:#E40014;font-weight:700}
+.eph-act{display:none;align-items:center;gap:10px;margin-inline-start:auto;flex-shrink:0}
+.eph-lang{display:inline-flex;border:1px solid #E1E8F8;border-radius:999px;background:#fff;padding:3px}
+.eph-lang a{font-size:12.5px;font-weight:700;color:#5B678C;padding:5px 10px;border-radius:999px;line-height:1}
+.eph-lang a.on{background:#1D419E;color:#fff}
+.eph-cta{background:#E40014;color:#fff!important;font-weight:700;font-size:14.5px;padding:11px 18px;border-radius:12px;white-space:nowrap;box-shadow:0 10px 22px -10px rgba(228,0,20,.7);transition:background .15s}
+.eph-cta:hover{background:#BF0011}
+.eph-burger{margin-inline-start:auto;width:44px;height:44px;border:1px solid #E1E8F8;background:#fff;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;color:#021F6A}
+.eph-burger svg{width:22px;height:22px}
+.eph-m{display:none;border-top:1px solid #E1E8F8;background:#fff;max-height:calc(100vh - 72px);overflow-y:auto;padding:10px 20px 24px}
+.eph-m.open{display:block}
+.eph-m>a,.eph-m summary{display:flex;align-items:center;justify-content:space-between;padding:13px 4px;border-bottom:1px solid #EEF2FB;color:#0B1B4B;font-weight:600;font-size:16px;cursor:pointer;list-style:none}
+.eph-m summary::-webkit-details-marker{display:none}
+.eph-m summary svg{width:16px;height:16px;transition:transform .2s}
+.eph-m details[open]>summary svg{transform:rotate(180deg)}
+.eph-m details a{display:block;padding:10px 14px;color:#334080;font-size:15px;border-bottom:1px dashed #EEF2FB}
+.eph-m details a.hot,.eph-m a.hot{color:#E40014;font-weight:700}
+.eph-m .eph-lang{margin:16px 0 10px}
+.eph-m .eph-cta{display:block;text-align:center;margin-top:12px}
+@media(min-width:1100px){.eph-nav,.eph-act{display:flex}.eph-burger,.eph-m,.eph-m.open{display:none!important}}
+@media(max-width:1099px){.eph-wrap{height:64px}.eph-logo img{height:44px}.eph-m{max-height:calc(100vh - 64px)}}

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Generates the three homepages (en, fr, ar) from one template so they never drift apart."""
-import html
+import html, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from header import build as build_header, head_tags
 WA = "https://wa.me/212664463723"
 PLATFORM = "https://online.europassacademy.com"
 
@@ -133,22 +135,11 @@ def build(code):
 <link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;500;600;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="{pre}assets/css/ep-home.css">
+{head_tags(code)}
 </head>
 <body class="ep-home">
 <div class="ep-bar"><div class="ep-promo"><span>{e(c['promo'])}</span><span class="pill">{e(c['pill'])}</span><a class="go" href="{pre}test-level.html">{e(c['promo_btn'])} →</a></div></div>
-<header class="ep-head" id="site-header">
- <div class="ep-wrap"><div class="ep-head-in">
-  <a href="{c['home']}" class="ep-logo"><img src="{pre}assets/images/europass-academy-logo.png" alt="EuroPass Academy" width="52" height="52" style="height:52px;width:auto"><span class="hidden sm:inline" translate="no">EuroPass <b>Academy</b></span></a>
-  <nav class="ep-nav" aria-label="Primary">{nav}</nav>
-  <div class="ep-head-act">
-   <div class="ep-lang-links">{langs}</div>
-   <a class="ep-btn ep-btn-ghost ep-hide-sm" href="{PLATFORM}">{e(c['login'])}</a>
-   <a class="ep-btn ep-btn-o ep-btn-sm ep-hide-sm" href="{pre}test-level.html">{e(c['start'])}</a>
-   <button class="ep-burger" id="burger" aria-label="Menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
-  </div>
- </div></div>
- <div class="ep-mnav" id="mnav" hidden>{nav}<a href="{PLATFORM}">{e(c['login'])}</a><a href="{pre}test-level.html">{e(c['start'])}</a></div>
-</header>
+{build_header(code,"index.html")}
 
 <main id="main">
 <section class="ep-hero"><div class="ep-wrap"><div class="ep-hero-grid">
@@ -207,11 +198,8 @@ def build(code):
 <a class="ep-fixed-wa" href="{WA}" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <script>
 (function(){{
- var b=document.getElementById('burger'),m=document.getElementById('mnav');
- b.addEventListener('click',function(){{var o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o)}});
- document.querySelectorAll('.ep-q button').forEach(function(btn){{btn.addEventListener('click',function(){{
+  document.querySelectorAll('.ep-q button').forEach(function(btn){{btn.addEventListener('click',function(){{
   var q=btn.parentNode,a=q.querySelector('.a'),open=q.classList.toggle('open');a.hidden=!open;btn.setAttribute('aria-expanded',open)}})}});
- var h=document.getElementById('site-header');window.addEventListener('scroll',function(){{h.classList.toggle('is-scrolled',window.scrollY>8)}});
 }})();
 </script>
 </body>
