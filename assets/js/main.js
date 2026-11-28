@@ -284,6 +284,8 @@ document.addEventListener('DOMContentLoaded', () => {
       l.style.color = '#CE0011'; l.style.fontWeight = '700';
       return l;
     };
+    // The shared header (data-eph) already carries this link inside its "More" menu.
+    if (header && header.hasAttribute('data-eph')) return;
     const nav = header && header.querySelector('nav');
     if (nav && nav.firstElementChild) nav.firstElementChild.after(lien('nav-link text-sm'));
     const tiroir = document.querySelector('#nav-drawer a.nav-link');

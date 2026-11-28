@@ -58,77 +58,21 @@
   <link rel="stylesheet" href="assets/css/ep-theme.css">
   <script src="https://unpkg.com/lucide@latest"></script>
 
+<link rel="stylesheet" href="assets/css/ep-header.css">
+<script src="assets/js/ep-header.js" defer></script>
 </head>
 <body>
 
   <a href="#main" class="skip-link">Skip to main content</a>
-  <header id="site-header" class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b" style="border-color:var(--border-default)">
-    <div class="container-ep flex items-center justify-between navbar-inner">
-      <a href="index.html" class="font-serif font-bold text-xl tracking-tight" style="color:var(--navy-700)"><img src="assets/images/europass-academy-logo.png" alt="EuroPass Academy" class="ep-logo-img" width="150" height="46"></a>
-      <nav class="hidden lg:flex items-center gap-7" aria-label="Primary">
-        <a href="index.html" class="nav-link text-sm">Home</a>
-        
-      <div class="relative group hidden lg:block">
-        <button class="nav-link text-sm inline-flex items-center gap-1">
-          Programs <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
-        </button>
-        <div class="absolute left-0 top-full pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150 z-30">
-          <div class="card p-2 w-64">
-            <a href="program-german.html" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm hover:bg-navy-50" style="color:var(--navy-700)"><i data-lucide="landmark" class="w-4 h-4" style="color:var(--navy-500)"></i> German</a>
-            <a href="program-french.html" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm hover:bg-navy-50" style="color:var(--navy-700)"><i data-lucide="croissant" class="w-4 h-4" style="color:var(--navy-500)"></i> French</a>
-            <a href="courses.html" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm hover:bg-navy-50" style="color:var(--navy-700)"><i data-lucide="briefcase" class="w-4 h-4" style="color:var(--navy-500)"></i> English</a>
-            <a href="program-nursing.html" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm hover:bg-navy-50" style="color:var(--navy-700)"><i data-lucide="heart-pulse" class="w-4 h-4" style="color:var(--navy-500)"></i> Nursing Program</a>
-            <a href="program-nursing-ausbildung.html" class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm hover:bg-navy-50" style="color:var(--navy-700)"><i data-lucide="plane" class="w-4 h-4" style="color:var(--navy-500)"></i> Ausbildung Training &amp; Placement</a>
-          </div>
-        </div>
-      </div>
-        <a href="test-level.html" class="nav-link text-sm">Level Test</a>
-        <a href="about.html" class="nav-link text-sm">About</a>
-        <a href="blog.html" class="nav-link text-sm">Blog</a>
-        <a href="contact.html" class="nav-link text-sm font-semibold" aria-current="page" style="color:var(--navy-700)">Contact</a>
-      </nav>
-      <div class="hidden lg:flex items-center gap-3">
-        <div class="lang-switch">
-          <a href="#" class="is-active">EN</a>
-          <a href="fr/contact.html" id="lang-switch-fr">FR</a>
-          <a href="ar/index.html" id="lang-switch-ar">AR</a>
-        </div>
-        <a href="login.html" class="btn-ghost inline-flex items-center gap-2 px-3 py-2 rounded-md text-sm font-medium">
-          <i data-lucide="log-in" class="w-4 h-4" style="color:var(--navy-700)"></i> Portal Login
-        </a>
-        <a href="signup.html" class="btn btn-primary btn-sm">Sign Up &amp; Start Learning</a>
-      </div>
-      <button id="nav-toggle" aria-expanded="false" aria-controls="nav-drawer" class="lg:hidden p-2 -mr-2" aria-label="Open menu">
-        <i data-lucide="menu" class="w-6 h-6" style="color:var(--navy-700)"></i>
-      </button>
-    </div>
-  </header>
-
-  <div id="nav-drawer" class="fixed inset-0 z-50 translate-x-full transition-transform duration-300 lg:hidden" aria-hidden="true">
-    <div class="absolute inset-0 bg-navy-900/40" onclick="document.getElementById('nav-close').click()"></div>
-    <div class="absolute right-0 top-0 bottom-0 w-80 max-w-[85%] bg-white p-6 flex flex-col gap-1 shadow-2xl overflow-y-auto">
-      <div class="flex items-center justify-between mb-6">
-        <span class="font-serif font-bold text-lg" style="color:var(--navy-700)">EURO<span style="color:var(--red-600)">PASS</span></span>
-        <div class="flex items-center gap-2">
-          <div class="lang-switch"><a href="#" class="is-active">EN</a><a href="fr/contact.html">FR</a><a href="ar/index.html">AR</a></div>
-          <button id="nav-close" aria-label="Close menu" class="p-2"><i data-lucide="x" class="w-5 h-5"></i></button>
-        </div>
-      </div>
-      <a href="index.html" class="py-3 border-b nav-link" style="border-color:var(--border-default)">Home</a>
-      <p class="text-xs font-semibold uppercase tracking-wide pt-3" style="color:var(--text-secondary)">Programs</p>
-      <a href="program-german.html" class="py-2.5 border-b nav-link flex items-center gap-2" style="border-color:var(--border-default)"><i data-lucide="landmark" class="w-4 h-4" style="color:var(--navy-500)"></i> German</a>
-      <a href="program-french.html" class="py-2.5 border-b nav-link flex items-center gap-2" style="border-color:var(--border-default)"><i data-lucide="croissant" class="w-4 h-4" style="color:var(--navy-500)"></i> French</a>
-      <a href="courses.html" class="py-2.5 border-b nav-link flex items-center gap-2" style="border-color:var(--border-default)"><i data-lucide="briefcase" class="w-4 h-4" style="color:var(--navy-500)"></i> English</a>
-      <a href="program-nursing.html" class="py-2.5 border-b nav-link flex items-center gap-2" style="border-color:var(--border-default)"><i data-lucide="heart-pulse" class="w-4 h-4" style="color:var(--navy-500)"></i> Nursing Program</a>
-      <a href="program-nursing-ausbildung.html" class="py-2.5 border-b nav-link flex items-center gap-2" style="border-color:var(--border-default)"><i data-lucide="plane" class="w-4 h-4" style="color:var(--navy-500)"></i> Ausbildung Training &amp; Placement</a>
-      <a href="test-level.html" class="py-3 border-b nav-link mt-2" style="border-color:var(--border-default); color:var(--teal-600)">Level Test</a>
-      <a href="about.html" class="py-3 border-b nav-link" style="border-color:var(--border-default)">About</a>
-      <a href="blog.html" class="py-3 border-b nav-link" style="border-color:var(--border-default)">Blog</a>
-      <a href="contact.html" class="py-3 border-b nav-link" style="border-color:var(--border-default)">Contact</a>
-      <a href="login.html" class="py-3 border-b nav-link flex items-center gap-2" style="border-color:var(--border-default)"><i data-lucide="log-in" class="w-4 h-4"></i> Portal Login</a>
-      <a href="signup.html" class="btn btn-primary mt-6 w-full">Sign Up &amp; Start Learning</a>
-    </div>
-  </div>
+  <header id="site-header" class="eph" data-eph>
+ <div class="eph-wrap">
+  <a class="eph-logo" href="index.html" aria-label="EuroPass Academy"><img src="assets/images/europass-academy-logo.png" alt="EuroPass Academy" width="50" height="50"></a>
+  <nav class="eph-nav" aria-label="Primary"><a href="program-german.html">German</a><a href="program-french.html">French</a><a href="courses.html">English</a><a href="program-nursing-ausbildung.html">Nursing &amp; Ausbildung</a><a href="about.html">About</a><details class="eph-more"><summary>More<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="eph-panel"><div class="eph-grp"><h4>Learn</h4><a href="test-level.html">Free level test</a><a href="program-nursing.html">Nursing program</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a><a href="https://ausbildung.europassacademy.com/?source=site-principal" class=hot>Ausbildung 2027</a></div><div class="eph-grp"><h4>Student area</h4><a href="https://online.europassacademy.com">Online platform</a><a href="login.html">Student login</a><a href="signup.html">Sign up</a><a href="student-dashboard.html">My dashboard</a></div><div class="eph-grp"><h4>Staff</h4><a href="teacher-dashboard.html">Teacher portal</a><a href="admin-dashboard.html">Admin / CRM</a><a href="europass-student-tracker.html">Student tracker</a></div></div></details></nav>
+  <div class="eph-act"><div class="eph-lang"><a href="ar/contact.html" id="lang-switch-ar" hreflang="ar" lang="ar">AR</a><a href="fr/contact.html" id="lang-switch-fr" hreflang="fr" lang="fr">FR</a><a href="contact.html" id="lang-switch-en" class=on aria-current=true hreflang="en" lang="en">EN</a></div><a class="eph-cta" href="test-level.html">Free level test</a></div>
+  <button class="eph-burger" type="button" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+ <div class="eph-m"><a href="program-german.html">German</a><a href="program-french.html">French</a><a href="courses.html">English</a><a href="program-nursing-ausbildung.html">Nursing &amp; Ausbildung</a><a href="about.html">About</a><details><summary>Learn<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><a href="test-level.html">Free level test</a><a href="program-nursing.html">Nursing program</a><a href="blog.html">Blog</a><a href="contact.html">Contact</a><a href="https://ausbildung.europassacademy.com/?source=site-principal" class=hot>Ausbildung 2027</a></details><details><summary>Student area<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><a href="https://online.europassacademy.com">Online platform</a><a href="login.html">Student login</a><a href="signup.html">Sign up</a><a href="student-dashboard.html">My dashboard</a></details><details><summary>Staff<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><a href="teacher-dashboard.html">Teacher portal</a><a href="admin-dashboard.html">Admin / CRM</a><a href="europass-student-tracker.html">Student tracker</a></details><div class="eph-lang"><a href="ar/contact.html" id="lang-switch-m-ar" hreflang="ar" lang="ar">AR</a><a href="fr/contact.html" id="lang-switch-m-fr" hreflang="fr" lang="fr">FR</a><a href="contact.html" id="lang-switch-m-en" class=on aria-current=true hreflang="en" lang="en">EN</a></div><a class="eph-cta" href="test-level.html">Free level test</a></div>
+</header>
 
 <main id="main">
 

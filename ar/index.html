@@ -19,21 +19,20 @@
 <link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;500;600;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="../assets/css/ep-home.css">
+<link rel="stylesheet" href="../assets/css/ep-header.css">
+<script src="../assets/js/ep-header.js" defer></script>
+
 </head>
 <body class="ep-home">
 <div class="ep-bar"><div class="ep-promo"><span>التسجيل مفتوح في برامج اللغات</span><span class="pill">اختبار مستوى مجاني</span><a class="go" href="../test-level.html">اختبر مستواك →</a></div></div>
-<header class="ep-head" id="site-header">
- <div class="ep-wrap"><div class="ep-head-in">
-  <a href="index.html" class="ep-logo"><img src="../assets/images/europass-academy-logo.png" alt="EuroPass Academy" width="52" height="52" style="height:52px;width:auto"><span class="hidden sm:inline" translate="no">EuroPass <b>Academy</b></span></a>
-  <nav class="ep-nav" aria-label="Primary"><a href="program-german.html">الألمانية</a><a href="program-french.html">الفرنسية</a><a href="courses.html">الإنجليزية</a><a href="program-nursing-ausbildung.html">التمريض وAusbildung</a><a href="about.html">من نحن</a><a href="blog.html">المدونة</a><a href="contact.html">اتصل بنا</a></nav>
-  <div class="ep-head-act">
-   <div class="ep-lang-links"><a href="../ar/index.html" class=on hreflang="ar">AR</a><a href="../fr/index.html" hreflang="fr">FR</a><a href="../index.html" hreflang="en">EN</a></div>
-   <a class="ep-btn ep-btn-ghost ep-hide-sm" href="https://online.europassacademy.com">منصة الطلاب</a>
-   <a class="ep-btn ep-btn-o ep-btn-sm ep-hide-sm" href="../test-level.html">اختبر مستواك مجانًا</a>
-   <button class="ep-burger" id="burger" aria-label="Menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
-  </div>
- </div></div>
- <div class="ep-mnav" id="mnav" hidden><a href="program-german.html">الألمانية</a><a href="program-french.html">الفرنسية</a><a href="courses.html">الإنجليزية</a><a href="program-nursing-ausbildung.html">التمريض وAusbildung</a><a href="about.html">من نحن</a><a href="blog.html">المدونة</a><a href="contact.html">اتصل بنا</a><a href="https://online.europassacademy.com">منصة الطلاب</a><a href="../test-level.html">اختبر مستواك مجانًا</a></div>
+<header id="site-header" class="eph" data-eph>
+ <div class="eph-wrap">
+  <a class="eph-logo" href="index.html" aria-label="EuroPass Academy"><img src="../assets/images/europass-academy-logo.png" alt="EuroPass Academy" width="50" height="50"></a>
+  <nav class="eph-nav" aria-label="التنقل الرئيسي"><a href="program-german.html">الألمانية</a><a href="program-french.html">الفرنسية</a><a href="courses.html">الإنجليزية</a><a href="program-nursing-ausbildung.html">التمريض وAusbildung</a><a href="about.html">من نحن</a><details class="eph-more"><summary>المزيد<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="eph-panel"><div class="eph-grp"><h4>تعلّم</h4><a href="test-level.html">اختبار المستوى المجاني</a><a href="program-nursing.html">برنامج التمريض</a><a href="blog.html">المدونة</a><a href="contact.html">اتصل بنا</a><a href="https://ausbildung.europassacademy.com/ar/?source=site-principal" class=hot>التكوين في ألمانيا 2027</a></div><div class="eph-grp"><h4>فضاء الطالب</h4><a href="https://online.europassacademy.com">المنصة الإلكترونية</a><a href="../login.html">دخول الطلاب</a><a href="../signup.html">التسجيل</a><a href="../student-dashboard.html">لوحتي</a></div><div class="eph-grp"><h4>الفريق</h4><a href="../teacher-dashboard.html">بوابة الأستاذ</a><a href="../admin-dashboard.html">الإدارة / CRM</a><a href="../europass-student-tracker.html">تتبع الطلاب</a></div></div></details></nav>
+  <div class="eph-act"><div class="eph-lang"><a href="index.html" id="lang-switch-ar" class=on aria-current=true hreflang="ar" lang="ar">AR</a><a href="../fr/index.html" id="lang-switch-fr" hreflang="fr" lang="fr">FR</a><a href="../index.html" id="lang-switch-en" hreflang="en" lang="en">EN</a></div><a class="eph-cta" href="test-level.html">اختبر مستواك مجانًا</a></div>
+  <button class="eph-burger" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ </div>
+ <div class="eph-m"><a href="program-german.html">الألمانية</a><a href="program-french.html">الفرنسية</a><a href="courses.html">الإنجليزية</a><a href="program-nursing-ausbildung.html">التمريض وAusbildung</a><a href="about.html">من نحن</a><details><summary>تعلّم<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><a href="test-level.html">اختبار المستوى المجاني</a><a href="program-nursing.html">برنامج التمريض</a><a href="blog.html">المدونة</a><a href="contact.html">اتصل بنا</a><a href="https://ausbildung.europassacademy.com/ar/?source=site-principal" class=hot>التكوين في ألمانيا 2027</a></details><details><summary>فضاء الطالب<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><a href="https://online.europassacademy.com">المنصة الإلكترونية</a><a href="../login.html">دخول الطلاب</a><a href="../signup.html">التسجيل</a><a href="../student-dashboard.html">لوحتي</a></details><details><summary>الفريق<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><a href="../teacher-dashboard.html">بوابة الأستاذ</a><a href="../admin-dashboard.html">الإدارة / CRM</a><a href="../europass-student-tracker.html">تتبع الطلاب</a></details><div class="eph-lang"><a href="index.html" id="lang-switch-m-ar" class=on aria-current=true hreflang="ar" lang="ar">AR</a><a href="../fr/index.html" id="lang-switch-m-fr" hreflang="fr" lang="fr">FR</a><a href="../index.html" id="lang-switch-m-en" hreflang="en" lang="en">EN</a></div><a class="eph-cta" href="test-level.html">اختبر مستواك مجانًا</a></div>
 </header>
 
 <main id="main">
@@ -93,11 +92,8 @@
 <a class="ep-fixed-wa" href="https://wa.me/212664463723" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
 <script>
 (function(){
- var b=document.getElementById('burger'),m=document.getElementById('mnav');
- b.addEventListener('click',function(){var o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o)});
- document.querySelectorAll('.ep-q button').forEach(function(btn){btn.addEventListener('click',function(){
+  document.querySelectorAll('.ep-q button').forEach(function(btn){btn.addEventListener('click',function(){
   var q=btn.parentNode,a=q.querySelector('.a'),open=q.classList.toggle('open');a.hidden=!open;btn.setAttribute('aria-expanded',open)})});
- var h=document.getElementById('site-header');window.addEventListener('scroll',function(){h.classList.toggle('is-scrolled',window.scrollY>8)});
 })();
 </script>
 </body>
