@@ -33,28 +33,29 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800;900&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800;900&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            navy: {50:'#EAF2FB',100:'#C7D6EC',300:'#8FA6C7',500:'#3E5A8C',600:'#234A85',700:'#1B3A6B',900:'#0B1D3A'},
-            red: {50:'#FBEAEA',300:'#F08585',600:'#D62828',700:'#A61E1E'},
+            navy: {50:'#F4F7FF',100:'#D5E1FA',300:'#9DB2E3',500:'#3A5BB8',600:'#2450B8',700:'#1D419E',900:'#021F6A'},
+            red: {50:'#FDECEE',300:'#FF5A68',600:'#E40014',700:'#BF0011'},
             amber: {100:'#F6E4C4',600:'#C77D14'},
             teal: {50:'#EFFCFA',500:'#14B8A6',600:'#0D9488'},
             success: {50:'#E9F7EE',600:'#15803D'},
             warning: {50:'#FDF3E7',600:'#B45309'},
             danger: {50:'#FDECEC',600:'#DC2626'}
           },
-          fontFamily: { serif: ['Baloo 2','Lora','Georgia','serif'], sans: ['Inter','system-ui','sans-serif'] },
+          fontFamily: { serif: ['Changa','Lora','Georgia','serif'], sans: ['Inter','system-ui','sans-serif'] },
           borderRadius: { sm:'6px', md:'10px', lg:'16px', xl:'24px' }
         }
       }
     }
   </script>
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/ep-theme.css">
   <script src="https://unpkg.com/lucide@latest"></script>
 
 </head>
@@ -63,9 +64,7 @@
   <a href="#main" class="skip-link">Skip to main content</a>
   <header id="site-header" class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b" style="border-color:var(--border-default)">
     <div class="container-ep flex items-center justify-between navbar-inner">
-      <a href="index.html" class="font-serif font-bold text-xl tracking-tight" style="color:var(--navy-700)">
-        EURO<span style="color:var(--red-600)">PASS</span>
-      </a>
+      <a href="index.html" class="font-serif font-bold text-xl tracking-tight" style="color:var(--navy-700)"><img src="assets/images/europass-academy-logo.png" alt="EuroPass Academy" class="ep-logo-img" width="150" height="46"></a>
       <nav class="hidden lg:flex items-center gap-7" aria-label="Primary">
         <a href="index.html" class="nav-link text-sm font-semibold" aria-current="page" style="color:var(--navy-700)">Home</a>
         

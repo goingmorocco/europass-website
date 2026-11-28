@@ -4,10 +4,10 @@
    ============================================================ */
 :root{
   /* Navy — trust / education */
-  --navy-900:#0B1D3A; --navy-700:#1B3A6B; --navy-600:#234A85; --navy-500:#3E5A8C;
-  --navy-300:#8FA6C7; --navy-100:#C7D6EC; --navy-50:#EAF2FB;
+  --navy-900:#021F6A; --navy-700:#1D419E; --navy-600:#2450B8; --navy-500:#3A5BB8;
+  --navy-300:#9DB2E3; --navy-100:#D5E1FA; --navy-50:#F4F7FF;
   /* Red — energy / action */
-  --red-700:#A61E1E; --red-600:#D62828; --red-300:#F08585; --red-50:#FBEAEA;
+  --red-700:#BF0011; --red-600:#E40014; --red-300:#FF5A68; --red-50:#FDECEE;
   /* Amber — motivation / achievement */
   --amber-600:#C77D14; --amber-100:#F6E4C4;
   /* Teal — modern accent, used for the multi-program/level-test redesign */
@@ -16,7 +16,7 @@
   --success-600:#15803D; --success-50:#E9F7EE;
   --warning-600:#B45309; --warning-50:#FDF3E7;
   --danger-600:#DC2626;  --danger-50:#FDECEC;
-  --info-600:#1B3A6B;    --info-50:#EAF2FB;
+  --info-600:#1D419E;    --info-50:#F4F7FF;
   /* Neutrals */
   --bg-page:#FAFBFC; --bg-surface:#FFFFFF; --bg-subtle:#F5F7FA;
   --border-default:#E3E8EF;
@@ -40,7 +40,7 @@ body{
   font-family:'Inter',system-ui,sans-serif;
   -webkit-font-smoothing:antialiased;
 }
-h1,h2,h3,h4,.font-display{ font-family:'Baloo 2', 'Lora', Georgia, serif; }
+h1,h2,h3,h4,.font-display{ font-family:'Changa', 'Lora', Georgia, serif; }
 
 /* Respect reduced motion globally */
 @media (prefers-reduced-motion: reduce){
@@ -266,8 +266,8 @@ h2{ color:var(--red-600) !important; text-transform:uppercase; letter-spacing:.0
 h3{ color:var(--navy-700) !important; text-transform:none; }
 
 /* Red becomes the unambiguous primary — teal buttons render red here too */
-.btn-teal{ background:linear-gradient(135deg, var(--red-600), #A61E1E) !important; }
-.btn-teal:hover{ background:linear-gradient(135deg, #A61E1E, var(--red-700)) !important; }
+.btn-teal{ background:linear-gradient(135deg, var(--red-600), #BF0011) !important; }
+.btn-teal:hover{ background:linear-gradient(135deg, #BF0011, var(--red-700)) !important; }
 
 /* Red stays an accent — blue/navy is primary again */
 .btn-teal{ background:linear-gradient(135deg, var(--navy-700), var(--navy-900)) !important; }
@@ -275,7 +275,7 @@ h3{ color:var(--navy-700) !important; text-transform:none; }
 
 .wow-hero{
   position:relative; overflow:hidden; isolation:isolate;
-  background:linear-gradient(155deg, #040a18 0%, #0b1d3a 40%, #16305e 75%, var(--navy-700) 100%);
+  background:linear-gradient(155deg, #040a18 0%, #021F6A 40%, #16305e 75%, var(--navy-700) 100%);
   min-height:calc(100vh - 4rem);
 }
 .wow-noise{ display:none; }

@@ -1,0 +1,65 @@
+/* ==========================================================================
+   EuroPass Academy — shared theme
+   Same visual language as the learning platform (online.europassacademy.com):
+   navy / royal blue / brand red, Changa type, light-gradient hero,
+   pill badges, 20px rounded cards, soft shadows.
+   Loaded AFTER style.css on every page, so it only restyles; no markup logic.
+   ========================================================================== */
+:root{
+  --ep-navy:#021F6A; --ep-navy2:#041945; --ep-blue:#1D419E; --ep-blue2:#2D5BD0;
+  --ep-red:#E40014; --ep-red2:#BF0011; --ep-ink:#0B1B4B; --ep-muted:#5B678C;
+  --ep-soft:#F4F7FF; --ep-line:#E1E8F8;
+  --ep-shadow:0 12px 40px -12px rgba(2,31,106,.22);
+  --text-primary:var(--ep-ink); --text-secondary:var(--ep-muted);
+  --bg-page:#fff; --bg-subtle:var(--ep-soft); --border-default:var(--ep-line);
+  --r-md:12px; --r-lg:20px; --r-xl:28px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Changa','Cairo','Inter',system-ui,sans-serif;color:var(--ep-ink);background:#fff;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,.font-serif{font-family:'Changa','Cairo',system-ui,sans-serif;letter-spacing:0}
+:lang(ar) body, html[lang="ar"] body{font-family:'Changa','Cairo',system-ui,sans-serif}
+
+/* header */
+#site-header{background:rgba(255,255,255,.92)!important;backdrop-filter:blur(12px);border-bottom:1px solid var(--ep-line)!important}
+#site-header .navbar-inner{height:74px}
+.ep-logo-img{height:46px;width:auto;display:block}
+.nav-link{font-weight:500}
+.nav-link:hover{color:var(--ep-blue)}
+.nav-link::after{background:var(--ep-red)!important}
+.lang-switch{border-radius:999px;border:1px solid var(--ep-line);background:#fff}
+
+/* buttons */
+.btn{border-radius:12px;font-weight:600;padding:.8rem 1.5rem;transition:transform .15s,box-shadow .15s,background .15s}
+.btn-primary{background:var(--ep-red);box-shadow:0 8px 22px -8px rgba(228,0,20,.5)}
+.btn-primary:hover{background:var(--ep-red2);transform:translateY(-2px);box-shadow:0 12px 26px -8px rgba(228,0,20,.55)}
+.btn-secondary{border:2px solid var(--ep-blue);color:var(--ep-blue);background:transparent}
+.btn-secondary:hover{background:var(--ep-soft)}
+.btn-sm{padding:.55rem 1.1rem;border-radius:10px}
+.btn-on-dark{background:#fff;color:var(--ep-navy)}
+
+/* cards, badges, eyebrows */
+.card{border:1px solid var(--ep-line);border-radius:20px;box-shadow:none;background:#fff}
+.card-hover:hover,.lift-hover:hover{box-shadow:var(--ep-shadow);transform:translateY(-3px)}
+.badge{border-radius:999px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:#fff;border:1px solid var(--ep-line);color:var(--ep-blue);font-weight:600;letter-spacing:0;text-transform:none}
+.bg-white.border,.section.bg-subtle{border-color:var(--ep-line)}
+
+/* hero: light gradient instead of the red photo overlay */
+.adecco-fullbleed-hero{background-image:none!important;background:linear-gradient(111deg,#E9F1FF,#FFFAEF)!important;position:relative;overflow:hidden}
+.adecco-fullbleed-scrim{display:none!important}
+.adecco-hero-card{background:transparent!important;box-shadow:none!important;padding:1rem 0!important;max-width:620px!important}
+.adecco-hero-card h1{color:var(--ep-navy);font-weight:700;font-size:clamp(32px,5vw,52px);line-height:1.15}
+.wow-hero{background:linear-gradient(111deg,#E9F1FF,#FFFAEF)!important}
+
+/* top announcement bars (red -> deep navy, like the platform) */
+[class*="bg-red-600"].text-center, .announce-bar, .top-bar{background:var(--ep-navy2)!important;color:#fff}
+
+/* footer */
+footer{background:var(--ep-soft)!important;border-color:var(--ep-line)!important}
+
+/* forms */
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ep-blue2);outline-offset:1px}
+
+/* announcement ribbon */
+.urgency-ribbon{background:var(--ep-navy2)!important;background-image:none!important;color:#fff!important;font-weight:500}
+.ep-logo-img{height:54px}
