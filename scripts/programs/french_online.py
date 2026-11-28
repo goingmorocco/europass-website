@@ -1,0 +1,202 @@
+DATA={'en': {'file': 'program-french-online.html',
+        'title': 'French Online | EuroPass Khemisset',
+        'desc': 'Live online French classes plus self-paced modules, DELF-aligned.',
+        'flag': '🇫🇷',
+        'badge': 'Learn French On Your Schedule',
+        'h1': 'French Online',
+        'crumb': 'French Online',
+        'lead': 'The same path to French fluency — live video classes and self-paced lessons, no commute required.',
+        'levels': ['A1', 'A2', 'B1', 'B2'],
+        'facts': [('fa-calendar-week', 'Flexible · live + self-paced'), ('fa-tag', 'From 550 MAD/mo')],
+        'cta': 'Test My French Level',
+        'cta_href': 'test-level.html?lang=fr',
+        'adv': 'Talk to an Advisor',
+        'online': ('program-french.html', 'Prefer studying online? Same language, flexible schedule'),
+        'photo': 'https://images.unsplash.com/photo-1758270705518-b61b40527e76?auto=format&fit=crop&w=1000&q=80',
+        'photo_alt': 'Live online French class',
+        'blocks': [{'kind': 'info3',
+                    'items': [("Who it's for", 'Students and professionals who want real French progress without a fixed weekly commute.'),
+                              ('What changes',
+                               'You’ll build the same speaking and DELF-aligned skills as our in-person track, through live video classes '
+                               'and an on-demand lesson library.'),
+                              ('How we teach it',
+                               '2 live video classes per week plus self-paced video modules, with monthly 1:1 progress check-ins with your '
+                               'coach.')]},
+                   {'kind': 'levels',
+                    'eyebrow': 'Curriculum',
+                    'h': 'What you’ll cover',
+                    'items': [('A1',
+                               'Foundations',
+                               'Greetings, basic questions, simple present tense — delivered live, practiced on your own time.'),
+                              ('A2', 'Everyday French', 'Past tense, making plans, shopping and travel situations.'),
+                              ('B1', 'Independent Use', 'Expressing opinions, understanding the news, workplace French.'),
+                              ('B2', 'Fluency Building', 'Nuanced expression, formal writing, DELF B2 exam preparation.')]},
+                   {'kind': 'generic',
+                    'eyebrow': 'Why This Program',
+                    'h': 'Why French Online Works Just as Well',
+                    'intro': [],
+                    'img': None,
+                    'bullets': [],
+                    'cards': [('Why Flexibility Doesn’t Cost You Progress',
+                               'You don’t need to sit in a classroom to build real French — you need consistent live speaking practice and '
+                               'a teacher who actually knows your progress. That’s exactly what this format gives you, without asking you '
+                               'to rearrange your week around a fixed class time every single day.'),
+                              ('What a Week Looks Like',
+                               'Two live video classes each week cover conversation and correction, exactly like an in-person session. '
+                               'Self-paced lessons fill in the gaps — grammar, vocabulary, listening practice — whenever your schedule '
+                               'actually has room, instead of everything living inside one fixed weekly slot.'),
+                              ('How We Keep Online French Personal',
+                               'Small live class sizes mean Lucas actually knows how you’re progressing, not just that you logged in. '
+                               'Monthly one-on-one check-ins keep you accountable and catch anything that’s not clicking before it becomes '
+                               'a bigger gap.'),
+                              ('Why Learn With EuroPass',
+                               'Lucas built this program around the same DELF-aligned curriculum as our in-person French track, so '
+                               'switching formats never means switching standards. You’re getting the same destination, just a more '
+                               'flexible road there.')],
+                    'note': ''},
+                   {'kind': 'teachers', 'h': 'Your Teacher', 'items': [('Lucas Moreau', 'Online French Coach · Flexible Learning')]},
+                   {'kind': 'faq',
+                    'h': 'French Online — common questions',
+                    'items': [('Do you prepare specifically for the DELF exam?',
+                               '<div class="px-5 pb-5 text-sm" style="color:var(--text-secondary)">Yes — our B1 and B2 levels include the '
+                               'same DELF exam preparation as our in-person track.</div>'),
+                              ('Can I switch to in-person later?',
+                               '<div class="px-5 pb-5 text-sm" style="color:var(--text-secondary)">Yes — talk to your advisor any time, or '
+                               'see our <a href="program-french.html" style="color:var(--ep-blue);font-weight:700">in-person French '
+                               'Program</a>.</div>')]},
+                   {'kind': 'cta', 'h': 'Find your starting level, free, in 5 minutes', 'sub': ''}]},
+ 'fr': {'file': 'program-french-online.html',
+        'title': 'Français en Ligne | EuroPass Khémisset',
+        'desc': 'Cours de français en ligne en direct et modules à votre rythme, alignés sur le DELF.',
+        'flag': '🇫🇷',
+        'badge': 'Apprenez le français à votre rythme',
+        'h1': 'Français en Ligne',
+        'crumb': 'Français en Ligne',
+        'lead': 'Le même chemin vers la maîtrise du français — cours vidéo en direct et leçons à votre rythme, sans déplacement '
+                'nécessaire.',
+        'levels': ['A1', 'A2', 'B1', 'B2'],
+        'facts': [('fa-calendar-week', 'Flexible · direct + à votre rythme'), ('fa-tag', 'À partir de 550 MAD/mois')],
+        'cta': 'Tester Mon Niveau de Français',
+        'cta_href': 'test-level.html',
+        'adv': 'Parler à un Conseiller',
+        'online': ('program-french.html', 'Vous préférez le présentiel ? Même langue, campus à Khémisset'),
+        'photo': 'https://images.unsplash.com/photo-1758270705518-b61b40527e76?auto=format&fit=crop&w=1000&q=80',
+        'photo_alt': 'Cours de français en ligne en direct',
+        'blocks': [{'kind': 'info3',
+                    'items': [('Pour qui',
+                               'Étudiants et professionnels qui veulent progresser réellement en français sans déplacement hebdomadaire '
+                               'fixe.'),
+                              ('Ce qui change',
+                               'Vous développerez les mêmes compétences orales alignées sur le DELF que notre filière en présentiel, via '
+                               'des cours vidéo en direct et une bibliothèque de leçons à la demande.'),
+                              ('Notre méthode',
+                               '2 cours vidéo en direct par semaine plus des modules vidéo à votre rythme, avec un suivi individuel '
+                               'mensuel avec votre coach.')]},
+                   {'kind': 'levels',
+                    'eyebrow': 'Programme',
+                    'h': 'Ce que vous allez apprendre',
+                    'items': [('A1',
+                               'Fondamentaux',
+                               "Salutations, questions de base, présent de l'indicatif — enseigné en direct, pratiqué à votre rythme."),
+                              ('A2', 'Français du Quotidien', "Temps du passé, faire des projets, situations d'achats et de voyage."),
+                              ('B1', 'Usage Autonome', "Exprimer des opinions, comprendre l'actualité, français professionnel."),
+                              ('B2', "Vers l'Aisance", "Expression nuancée, rédaction formelle, préparation à l'examen DELF B2.")]},
+                   {'kind': 'generic',
+                    'eyebrow': 'Pourquoi Ce Programme',
+                    'h': 'Pourquoi le français en ligne fonctionne tout aussi bien',
+                    'intro': [],
+                    'img': None,
+                    'bullets': [],
+                    'cards': [('Pourquoi la flexibilité ne vous coûte pas de progrès',
+                               "Vous n'avez pas besoin d'être assis en classe pour construire un vrai français — vous avez besoin d'une "
+                               "pratique orale régulière en direct et d'un professeur qui connaît vraiment vos progrès. C'est exactement "
+                               "ce que ce format vous offre, sans vous demander de réorganiser votre semaine autour d'un horaire de cours "
+                               'fixe chaque jour.'),
+                              ('À quoi ressemble une semaine',
+                               'Deux cours vidéo en direct par semaine couvrent la conversation et la correction, exactement comme une '
+                               'session en présentiel. Les leçons à votre rythme comblent les lacunes — grammaire, vocabulaire, '
+                               'compréhension orale — dès que votre emploi du temps le permet, plutôt que tout concentré dans un seul '
+                               'créneau hebdomadaire fixe.'),
+                              ('Comment nous gardons le français en ligne personnel',
+                               'De petits groupes en direct signifient que Lucas sait vraiment où vous en êtes, pas seulement que vous '
+                               'vous êtes connecté. Des points individuels mensuels vous responsabilisent et détectent ce qui ne '
+                               'fonctionne pas avant que ça ne devienne un vrai retard.'),
+                              ('Pourquoi apprendre avec EuroPass',
+                               'Lucas a construit ce programme autour du même contenu aligné sur le DELF que notre filière française en '
+                               "présentiel, changer de format ne signifie donc jamais changer de niveau d'exigence. Vous arrivez à la même "
+                               'destination, juste par un chemin plus flexible.')],
+                    'note': ''},
+                   {'kind': 'teachers',
+                    'h': 'Votre Professeur',
+                    'items': [('Lucas Moreau', 'Coach de Français en Ligne · Apprentissage Flexible')]},
+                   {'kind': 'faq',
+                    'h': 'Français en Ligne — questions fréquentes',
+                    'items': [("Préparez-vous spécifiquement à l'examen DELF ?",
+                               '<div class="px-5 pb-5 text-sm" style="color:var(--text-secondary)">Oui — nos niveaux B1 et B2 incluent la '
+                               "même préparation à l'examen DELF que notre filière en présentiel.</div>"),
+                              ('Puis-je passer au présentiel plus tard ?',
+                               '<div class="px-5 pb-5 text-sm" style="color:var(--text-secondary)">Oui — parlez-en à votre conseiller à '
+                               'tout moment, ou consultez notre <a href="program-french.html" '
+                               'style="color:var(--ep-blue);font-weight:700">Programme Français en présentiel</a>.</div>')]},
+                   {'kind': 'cta', 'h': 'Trouvez votre niveau de départ, gratuitement, en 5 minutes', 'sub': ''}]},
+ 'ar': {'file': 'program-french-online.html',
+        'title': 'دروس الفرنسية أونلاين والتحضير لـ DELF | EuroPass',
+        'desc': 'دروس فرنسية تفاعلية عبر الإنترنت من A1 إلى B2، مع ممارسة مباشرة، مواد تعليمية، متابعة وتحضير لامتحان DELF.',
+        'flag': '🇫🇷',
+        'badge': 'تعلّم الفرنسية وفق جدولك',
+        'h1': 'تعلّم الفرنسية أونلاين من A1 إلى B2',
+        'crumb': 'تعلّم الفرنسية أونلاين من A1 إلى B2',
+        'lead': 'حصص مباشرة وتفاعلية تساعدك على تطوير المحادثة والفهم والكتابة، دون الحاجة إلى التنقل.',
+        'levels': ['A1', 'A2', 'B1', 'B2'],
+        'facts': [('fa-calendar-week', 'حصص مباشرة وتفاعلية'), ('fa-tag', 'تحضير DELF')],
+        'cta': 'اختبر مستواي الفرنسي',
+        'cta_href': 'test-level.html?lang=fr',
+        'adv': 'تحدث مع مستشار',
+        'online': ('program-french.html', 'تفضّل الحضور شخصيًا؟ راجع برنامجنا الفرنسي الحضوري'),
+        'photo': 'https://images.unsplash.com/photo-1758270705518-b61b40527e76?auto=format&fit=crop&w=1000&q=80',
+        'photo_alt': 'حصة فرنسية مباشرة عبر الإنترنت',
+        'blocks': [{'kind': 'info3',
+                    'items': [('لمن هذا البرنامج', 'طلاب ومحترفون يريدون تقدمًا حقيقيًا في الفرنسية دون التزام حضوري أسبوعي ثابت.'),
+                              ('ما الذي يتغيّر',
+                               'ستطوّر مهارات المحادثة والفهم والكتابة، مع تمارين مناسبة لمستواك والتحضير لـ DELF عند الحاجة.'),
+                              ('كيف ندرّسها', 'حصص مباشرة، أنشطة تطبيقية، مواد للمراجعة ومتابعة تساعدك على تثبيت ما تعلمته.')]},
+                   {'kind': 'levels',
+                    'eyebrow': 'المنهج',
+                    'h': 'ما الذي ستغطيه',
+                    'items': [('A1', 'الأساسيات', 'التحيات، الأسئلة الأساسية، المضارع البسيط — تُقدَّم مباشرة، وتُمارَس في وقتك الخاص.'),
+                              ('A2', 'الفرنسية اليومية', 'الماضي، وضع الخطط، مواقف التسوق والسفر.'),
+                              ('B1', 'الاستخدام المستقل', 'التعبير عن الرأي، فهم الأخبار، الفرنسية في بيئة العمل.'),
+                              ('B2', 'بناء الطلاقة', 'تعبير دقيق، كتابة رسمية، التحضير لامتحان DELF B2.')]},
+                   {'kind': 'generic',
+                    'eyebrow': 'لماذا هذا البرنامج',
+                    'h': 'المرونة لا تعني التعلّم وحدك',
+                    'intro': [],
+                    'img': None,
+                    'bullets': [],
+                    'cards': [('لماذا المرونة لا تكلّفك تقدّمك',
+                               'لا تحتاج للجلوس في فصل دراسي لبناء فرنسية حقيقية — تحتاج ممارسة محادثة مباشرة ومنتظمة، وأستاذًا يعرف '
+                               'تقدّمك فعليًا. هذا بالضبط ما توفره هذه الصيغة، دون أن تطلب منك إعادة ترتيب أسبوعك حول موعد حصة ثابت كل '
+                               'يوم.'),
+                              ('كيف يبدو الأسبوع',
+                               'تجمع الحصص بين المحادثة والتصحيح والشرح، وتدعمها مواد مراجعة وتمارين يمكنك إنجازها بين اللقاءات. يُحدَّد '
+                               'الإيقاع بحسب المجموعة والمستوى المتاحين.'),
+                              ('كيف نحافظ على الطابع الشخصي للفرنسية عبر الإنترنت',
+                               'نخصص وقتًا للمشاركة والتصحيح، ونستخدم التمارين والمتابعة لرصد الصعوبات مبكرًا. هكذا يبقى تقدّمك واضحًا حتى '
+                               'عندما تتعلم عن بُعد.'),
+                              ('لماذا التعلّم مع EuroPass',
+                               'يتبع البرنامج تدرج مستويات A1–B2، ويربط اللغة العملية بمهارات الامتحان عند اختيار التحضير لـ DELF. الصيغة '
+                               'مرنة، لكن الأهداف التعليمية تبقى محددة.')],
+                    'note': ''},
+                   {'kind': 'teachers',
+                    'h': 'الإشراف التعليمي',
+                    'items': [('فريق اللغة الفرنسية', 'حصص مباشرة · مستويات A1–B2 · تحضير DELF')]},
+                   {'kind': 'faq',
+                    'h': 'الفرنسية عبر الإنترنت — أسئلة متكررة',
+                    'items': [('هل تحضّرون خصيصًا لامتحان DELF؟',
+                               '<div class="px-5 pb-5 text-sm" style="color:var(--text-secondary)">نعم — مستويا B1 وB2 لدينا يشملان نفس '
+                               'التحضير لامتحان DELF كمسارنا الحضوري.</div>'),
+                              ('هل يمكنني الانتقال للحضوري لاحقًا؟',
+                               '<div class="px-5 pb-5 text-sm" style="color:var(--text-secondary)">نعم — تحدث مع مستشارك في أي وقت، أو '
+                               'راجع <a href="program-french.html" style="color:var(--ep-blue);font-weight:700">برنامجنا الفرنسي '
+                               'الحضوري</a>.</div>')]},
+                   {'kind': 'cta', 'h': 'اعرف مستواك المبدئي، مجانًا، خلال 5 دقائق', 'sub': ''}]}}
