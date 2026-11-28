@@ -14,7 +14,7 @@
 .eph-more>summary svg{width:14px;height:14px;transition:transform .2s}
 .eph-more[open]>summary svg{transform:rotate(180deg)}
 .eph-more{position:relative}
-.eph-panel{position:absolute;inset-inline-end:0;top:calc(100% + 10px);width:min(680px,92vw);background:#fff;border:1px solid #E1E8F8;border-radius:20px;box-shadow:0 24px 60px -20px rgba(2,31,106,.35);padding:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;z-index:70}
+.eph-panel{position:absolute;inset-inline-end:0;top:calc(100% + 10px);width:min(480px,92vw);background:#fff;border:1px solid #E1E8F8;border-radius:20px;box-shadow:0 24px 60px -20px rgba(2,31,106,.35);padding:18px;display:grid;grid-template-columns:repeat(2,1fr);gap:18px;z-index:70}
 .eph-nav .eph-more{margin-inline-start:0}
 .eph-grp h4{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#5B678C;margin:0 0 6px;padding:0 10px}
 .eph-grp a{display:block;padding:8px 10px;border-radius:10px;font-size:14.5px;color:#0B1B4B;font-weight:500}

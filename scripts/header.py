@@ -10,18 +10,15 @@ T = {
  'en': dict(main=[('program-german.html','German'),('program-french.html','French'),('courses.html','English'),('program-nursing-ausbildung.html','Nursing & Ausbildung'),('about.html','About')],
    more='More', cta='Free level test', menu='Menu', primary='Primary',
    groups=[('Learn',[('test-level.html','Free level test',0),('program-nursing.html','Nursing program',0),('blog.html','Blog',0),('contact.html','Contact',0),('@ausb','Ausbildung 2027',1)]),
-           ('Student area',[('@online','Online platform',0),('@login.html','Student login',0),('@signup.html','Sign up',0),('@student-dashboard.html','My dashboard',0)]),
-           ('Staff',[('@teacher-dashboard.html','Teacher portal',0),('@admin-dashboard.html','Admin / CRM',0),('@europass-student-tracker.html','Student tracker',0)])]),
+           ('Student area',[('@online','Online platform',0),('@online','Student login',0)])]),
  'fr': dict(main=[('program-german.html','Allemand'),('program-french.html','Français'),('courses.html','Anglais'),('program-nursing-ausbildung.html','Soins & Ausbildung'),('about.html','À propos')],
    more='Plus', cta='Test de niveau gratuit', menu='Menu', primary='Principal',
    groups=[('Apprendre',[('test-level.html','Test de niveau gratuit',0),('program-nursing.html','Programme infirmier',0),('blog.html','Blog',0),('contact.html','Contact',0),('@ausb','Ausbildung 2027',1)]),
-           ('Espace élève',[('@online','Plateforme en ligne',0),('@login.html','Connexion élève',0),('@signup.html','Inscription',0),('@student-dashboard.html','Mon tableau de bord',0)]),
-           ('Équipe',[('@teacher-dashboard.html','Portail enseignant',0),('@admin-dashboard.html','Admin / CRM',0),('@europass-student-tracker.html','Suivi des élèves',0)])]),
+           ('Espace élève',[('@online','Plateforme en ligne',0),('@online','Connexion élève',0)])]),
  'ar': dict(main=[('program-german.html','الألمانية'),('program-french.html','الفرنسية'),('courses.html','الإنجليزية'),('program-nursing-ausbildung.html','التمريض وAusbildung'),('about.html','من نحن')],
    more='المزيد', cta='اختبر مستواك مجانًا', menu='القائمة', primary='التنقل الرئيسي',
    groups=[('تعلّم',[('test-level.html','اختبار المستوى المجاني',0),('program-nursing.html','برنامج التمريض',0),('blog.html','المدونة',0),('contact.html','اتصل بنا',0),('@ausb','التكوين في ألمانيا 2027',1)]),
-           ('فضاء الطالب',[('@online','المنصة الإلكترونية',0),('@login.html','دخول الطلاب',0),('@signup.html','التسجيل',0),('@student-dashboard.html','لوحتي',0)]),
-           ('الفريق',[('@teacher-dashboard.html','بوابة الأستاذ',0),('@admin-dashboard.html','الإدارة / CRM',0),('@europass-student-tracker.html','تتبع الطلاب',0)])]),
+           ('فضاء الطالب',[('@online','المنصة الإلكترونية',0),('@online','دخول الطلاب',0)])]),
 }
 CHEV='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>'
 BURG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'

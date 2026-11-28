@@ -3,10 +3,6 @@ Disallow: /login.html
 Disallow: /signup.html
 Disallow: /forgot-password.html
 Disallow: /reset-password.html
-Disallow: /admin-dashboard.html
-Disallow: /teacher-dashboard.html
-Disallow: /student-dashboard.html
-Disallow: /dashboard-student.html
 Allow: /
 
 Sitemap: https://europassacademy.com/sitemap.xml
