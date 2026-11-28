@@ -14,7 +14,7 @@ done=0
 for f in sorted(glob.glob(ROOT+'/*.html')+glob.glob(ROOT+'/ar/*.html')+glob.glob(ROOT+'/fr/*.html')):
     s=open(f,encoding='utf-8').read()
     m=re.search(r'<header\b[^>]*id="site-header"[^>]*>', s)
-    if not m or 'data-eph' in m.group(0): continue
+    if not m: continue
     lang='ar' if '/ar/' in f else 'fr' if '/fr/' in f else 'en'
     rel=os.path.basename(f)
     end=span(s,m.start(),'header')
