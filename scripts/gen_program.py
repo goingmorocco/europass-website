@@ -59,6 +59,11 @@ def build(lang, P):
     adv=P.get('adv') or u['adv']
     cta_t=(cta or {}).get('h') or u['cta_t']; cta_sub=(cta or {}).get('sub','')
     cta_href=pre+P['cta_href'] if P.get('cta_href') else pre+'test-level.html'
+    def hh(h): return WA if h.startswith('contact.html') else (pre+h if not h.startswith('http') else h)
+    ctas=P.get('ctas') or [(P['cta'],P.get('cta_href','test-level.html')),(adv,'contact.html')]
+    cta_html=f'<a class="ep-btn ep-btn-o" href="{hh(ctas[0][1])}">{E(ctas[0][0])}</a>'+''.join(f'<a class="ep-btn ep-btn-out" href="{hh(h_)}">{E(t_)}</a>' for t_,h_ in ctas[1:2])
+    photo=P['photo'] if P['photo'].startswith('http') else pre+P['photo']
+    extra=''.join(f'<p style="margin-top:14px;color:var(--ep-muted);font-size:15.5px;line-height:1.7">{x}</p>' for x in P.get('hero_extra',[]))
     online=f'<p style="margin-top:18px;font-size:15px"><a href="{P["online"][0]}" style="color:var(--ep-blue);font-weight:700">{E(P["online"][1])} →</a></p>' if P.get('online') else ''
     alt={k:(('' if k=='en' else k+'/')+rel) for k in ('en','fr','ar')}
     return f'''<!DOCTYPE html>
@@ -92,10 +97,11 @@ def build(lang, P):
   <p class="ep-lead" style="margin-top:16px">{E(P['lead'])}</p>
   <div class="ep-levels">{levels}</div>
   <div class="ep-facts">{facts}</div>
-  <div class="ep-hero-cta"><a class="ep-btn ep-btn-o" href="{cta_href}">{E(P['cta'])}</a><a class="ep-btn ep-btn-out" href="{WA}"><i class="fab fa-whatsapp"></i> {E(adv)}</a></div>
+  <div class="ep-hero-cta">{cta_html}</div>
+  {extra}
   {online}
  </div>
- <div class="ep-photo"><img src="{P['photo']}" alt="{E(P['photo_alt'])}" loading="eager"></div>
+ <div class="ep-photo"><img src="{photo}" alt="{E(P['photo_alt'])}" loading="eager"></div>
 </div></div></section>
 
 {sections}
