@@ -42,7 +42,7 @@ def block(s, last):
     else:
         for d in s.find_all('div'):
             dp=[c for c in d.find_all('p',recursive=False)]
-            if len(dp)==2 and not d.find('div'):
+            if len(dp)==2 and not any(dd.find('p') for dd in d.find_all('div')):
                 blk['cards'].append((tx(dp[0]),clean_html(inner(dp[1])))); used.update(id(x) for x in dp)
     rest=[p for p in ps if id(p) not in used and tx(p)!=blk['eyebrow'] and not p.find_parent('li')]
     if blk['cards'] and rest and rest[-1].sourceline is not None and max((x.sourceline or 0) for x in s.find_all(['h3','div']) if x.find('p'))<=(rest[-1].sourceline or 0) and len(rest)>=1:
@@ -65,11 +65,13 @@ def extract(path):
     lv=[tx(s) for s in h.find_all('span') if re.fullmatch(r'[ABC][12]',tx(s))]; P['levels']=lv
     P['facts']=[('fa-calendar-week' if i==0 else 'fa-tag',tx(s)) for i,s in enumerate([s for s in h.find_all('span') if s.find('i')])]
     ctas=[a for a in h.find_all('a') if 'btn' in ' '.join(a.get('class',[]))]
+    P['ctas']=[(tx(a),a['href'].replace('../','')) for a in ctas]
+    lead_p=h.find('h1').find_next('p'); P['hero_extra']=[clean_html(inner(x)) for x in h.find_all('p') if x is not lead_p and not x.find('a',class_=lambda c:c and 'btn' in ' '.join(c)) and not x.find_parent('a') and x is not (ol[0].parent if False else None) and x.find_parent('div') is lead_p.find_parent('div')]
     P['cta']=tx(ctas[0]); P['cta_href']=ctas[0]['href'].replace('../',''); P['adv']=tx(ctas[1]) if len(ctas)>1 else ''
     ol=[a for a in h.find_all('a') if 'online' in a.get('href','') or re.search(r'program-(german|french)\.html',a.get('href',''))]
     if ol and not any(a is c for c in ctas for a in [ol[0]]):
         a=ol[0]; a['href']=a['href'].replace('../',''); rest=tx(a.parent).replace(tx(a),'').strip(); P['online']=(a['href'],(tx(a)+(' '+rest if rest else '')).rstrip('.'))
-    img=h.find('img'); P['photo']=img['src'] if img else ''; P['photo_alt']=img.get('alt','') if img else ''
+    img=h.find('img'); P['photo']=img['src'].replace('../','') if img else ''; P['photo_alt']=img.get('alt','') if img else ''
     rest=secs[1:]; blocks=[]
     for s_ in rest:
         blk=block(s_, s_ is rest[-1])
